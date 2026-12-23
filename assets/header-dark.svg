@@ -1,0 +1,20 @@
+<svg width="880" height="216" viewBox="0 0 880 216" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Yang Binran — Software Engineer</title>
+  <desc id="desc">Web, desktop, backend and developer tools. Less, but better.</desc>
+  <rect x="0.5" y="0.5" width="879" height="215" stroke="#272A33"/>
+  <line x1="28" y1="48" x2="852" y2="48" stroke="#272A33"/>
+
+  <line x1="28" y1="188" x2="852" y2="188" stroke="#272A33"/>
+
+  <rect x="28" y="24" width="8" height="8" fill="#FF5A36"/>
+  <text x="44" y="32" fill="#A1A1AA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4">BIN-RAN / STUDIO INDEX</text>
+  <text x="852" y="32" text-anchor="end" fill="#71717A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4">WEB · DESKTOP · SYSTEMS</text>
+
+  <text x="26" y="114" fill="#F4F4F5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="54" font-weight="650" letter-spacing="-1.8">Yang Binran</text>
+  <text x="29" y="145" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" letter-spacing="0.1">Software engineer building clean, reliable tools &amp; interfaces.</text>
+  <text x="29" y="172" fill="#E4E4E7" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif" font-size="13" letter-spacing="0.8">全栈工程  /  跨平台桌面端  /  服务端与开发者工具</text>
+
+  <text x="28" y="206" fill="#A1A1AA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="0.5">@bin-ran</text>
+  <text x="852" y="206" text-anchor="end" fill="#71717A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6">LESS, BUT BETTER.</text>
+
+</svg>
